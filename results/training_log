@@ -1,0 +1,258 @@
+Training engine active. Running on device: cuda
+Connecting data pipelines
+building 60-class lookup table
+Data split finalized: 48000 training items, 12000 validation items.
+
+ Launching multi-task optimization look (7 epochs)
+Epoch [1/7] Batch [100/3000]-> Total Loss: 1.0988 | Class Loss: 2.2112 | Box MSE: 0.0189
+Epoch [1/7] Batch [200/3000]-> Total Loss: -0.1041 | Class Loss: 1.2090 | Box MSE: 0.0161
+Epoch [1/7] Batch [300/3000]-> Total Loss: 0.1261 | Class Loss: 1.3355 | Box MSE: 0.0176
+Epoch [1/7] Batch [400/3000]-> Total Loss: -0.5324 | Class Loss: 1.1298 | Box MSE: 0.0114
+Epoch [1/7] Batch [500/3000]-> Total Loss: -0.7839 | Class Loss: 0.7087 | Box MSE: 0.0136
+Epoch [1/7] Batch [600/3000]-> Total Loss: -0.7195 | Class Loss: 0.9312 | Box MSE: 0.0115
+Epoch [1/7] Batch [700/3000]-> Total Loss: -0.8358 | Class Loss: 1.0974 | Box MSE: 0.0077
+Epoch [1/7] Batch [800/3000]-> Total Loss: -1.2639 | Class Loss: 0.8194 | Box MSE: 0.0055
+Epoch [1/7] Batch [900/3000]-> Total Loss: -1.2422 | Class Loss: 0.8633 | Box MSE: 0.0052
+Epoch [1/7] Batch [1000/3000]-> Total Loss: -0.4864 | Class Loss: 1.5542 | Box MSE: 0.0063
+Epoch [1/7] Batch [1100/3000]-> Total Loss: -0.8679 | Class Loss: 1.1988 | Box MSE: 0.0058
+Epoch [1/7] Batch [1200/3000]-> Total Loss: -1.2791 | Class Loss: 0.6548 | Box MSE: 0.0076
+Epoch [1/7] Batch [1300/3000]-> Total Loss: -1.6332 | Class Loss: 0.4747 | Box MSE: 0.0052
+Epoch [1/7] Batch [1400/3000]-> Total Loss: -1.4869 | Class Loss: 0.3911 | Box MSE: 0.0085
+Epoch [1/7] Batch [1500/3000]-> Total Loss: -1.7323 | Class Loss: 0.4401 | Box MSE: 0.0045
+Epoch [1/7] Batch [1600/3000]-> Total Loss: -1.1049 | Class Loss: 0.8277 | Box MSE: 0.0077
+Epoch [1/7] Batch [1700/3000]-> Total Loss: -1.6010 | Class Loss: 0.4930 | Box MSE: 0.0056
+Epoch [1/7] Batch [1800/3000]-> Total Loss: -1.0918 | Class Loss: 1.0732 | Box MSE: 0.0044
+Epoch [1/7] Batch [1900/3000]-> Total Loss: -1.4516 | Class Loss: 0.5937 | Box MSE: 0.0063
+Epoch [1/7] Batch [2000/3000]-> Total Loss: -1.8025 | Class Loss: 0.3488 | Box MSE: 0.0051
+Epoch [1/7] Batch [2100/3000]-> Total Loss: -1.5778 | Class Loss: 0.2840 | Box MSE: 0.0092
+Epoch [1/7] Batch [2200/3000]-> Total Loss: -1.0282 | Class Loss: 0.9294 | Box MSE: 0.0074
+Epoch [1/7] Batch [2300/3000]-> Total Loss: -1.4258 | Class Loss: 0.6332 | Box MSE: 0.0063
+Epoch [1/7] Batch [2400/3000]-> Total Loss: -1.4349 | Class Loss: 0.5155 | Box MSE: 0.0080
+Epoch [1/7] Batch [2500/3000]-> Total Loss: -1.6745 | Class Loss: 0.6539 | Box MSE: 0.0027
+Epoch [1/7] Batch [2600/3000]-> Total Loss: -1.7855 | Class Loss: 0.3705 | Box MSE: 0.0055
+Epoch [1/7] Batch [2700/3000]-> Total Loss: -1.5453 | Class Loss: 0.7847 | Box MSE: 0.0025
+Epoch [1/7] Batch [2800/3000]-> Total Loss: -1.5834 | Class Loss: 0.4791 | Box MSE: 0.0067
+Epoch [1/7] Batch [2900/3000]-> Total Loss: -2.3117 | Class Loss: 0.1858 | Box MSE: 0.0014
+Epoch [1/7] Batch [3000/3000]-> Total Loss: -1.5933 | Class Loss: 0.5966 | Box MSE: 0.0049
+
+=== Epoch 1 Summary ===
+Average Total Loss : -1.0870
+Average Class Loss : 0.8436
+Average Box MSE    : 0.0079
+------------------------------
+Epoch [2/7] Batch [100/3000]-> Total Loss: -1.5374 | Class Loss: 0.3807 | Box MSE: 0.0090
+Epoch [2/7] Batch [200/3000]-> Total Loss: -1.6415 | Class Loss: 0.4015 | Box MSE: 0.0073
+Epoch [2/7] Batch [300/3000]-> Total Loss: -1.8719 | Class Loss: 0.4986 | Box MSE: 0.0028
+Epoch [2/7] Batch [400/3000]-> Total Loss: -2.1188 | Class Loss: 0.3351 | Box MSE: 0.0022
+Epoch [2/7] Batch [500/3000]-> Total Loss: -2.0008 | Class Loss: 0.2568 | Box MSE: 0.0051
+Epoch [2/7] Batch [600/3000]-> Total Loss: -1.4840 | Class Loss: 0.9100 | Box MSE: 0.0016
+Epoch [2/7] Batch [700/3000]-> Total Loss: -1.8312 | Class Loss: 0.5522 | Box MSE: 0.0028
+Epoch [2/7] Batch [800/3000]-> Total Loss: -2.0063 | Class Loss: 0.4318 | Box MSE: 0.0024
+Epoch [2/7] Batch [900/3000]-> Total Loss: -1.7735 | Class Loss: 0.7089 | Box MSE: 0.0011
+Epoch [2/7] Batch [1000/3000]-> Total Loss: -2.3401 | Class Loss: 0.2048 | Box MSE: 0.0019
+Epoch [2/7] Batch [1100/3000]-> Total Loss: -1.7912 | Class Loss: 0.5978 | Box MSE: 0.0027
+Epoch [2/7] Batch [1200/3000]-> Total Loss: -1.5271 | Class Loss: 0.7323 | Box MSE: 0.0040
+Epoch [2/7] Batch [1300/3000]-> Total Loss: -2.2630 | Class Loss: 0.3054 | Box MSE: 0.0016
+Epoch [2/7] Batch [1400/3000]-> Total Loss: -2.2989 | Class Loss: 0.2269 | Box MSE: 0.0025
+Epoch [2/7] Batch [1500/3000]-> Total Loss: -1.8158 | Class Loss: 0.2981 | Box MSE: 0.0075
+Epoch [2/7] Batch [1600/3000]-> Total Loss: -2.2363 | Class Loss: 0.2382 | Box MSE: 0.0033
+Epoch [2/7] Batch [1700/3000]-> Total Loss: -1.9730 | Class Loss: 0.4739 | Box MSE: 0.0028
+Epoch [2/7] Batch [1800/3000]-> Total Loss: -1.6089 | Class Loss: 0.4687 | Box MSE: 0.0074
+Epoch [2/7] Batch [1900/3000]-> Total Loss: -1.2455 | Class Loss: 0.5954 | Box MSE: 0.0097
+Epoch [2/7] Batch [2000/3000]-> Total Loss: -1.7178 | Class Loss: 0.6332 | Box MSE: 0.0034
+Epoch [2/7] Batch [2100/3000]-> Total Loss: -2.2001 | Class Loss: 0.2235 | Box MSE: 0.0043
+Epoch [2/7] Batch [2200/3000]-> Total Loss: -2.2398 | Class Loss: 0.3814 | Box MSE: 0.0013
+Epoch [2/7] Batch [2300/3000]-> Total Loss: -2.2351 | Class Loss: 0.2177 | Box MSE: 0.0041
+Epoch [2/7] Batch [2400/3000]-> Total Loss: -1.9219 | Class Loss: 0.2574 | Box MSE: 0.0073
+Epoch [2/7] Batch [2500/3000]-> Total Loss: -2.1775 | Class Loss: 0.3349 | Box MSE: 0.0030
+Epoch [2/7] Batch [2600/3000]-> Total Loss: -2.1659 | Class Loss: 0.4038 | Box MSE: 0.0021
+Epoch [2/7] Batch [2700/3000]-> Total Loss: -2.2251 | Class Loss: 0.2477 | Box MSE: 0.0041
+Epoch [2/7] Batch [2800/3000]-> Total Loss: -2.6136 | Class Loss: 0.0459 | Box MSE: 0.0030
+Epoch [2/7] Batch [2900/3000]-> Total Loss: -1.9374 | Class Loss: 0.3973 | Box MSE: 0.0050
+Epoch [2/7] Batch [3000/3000]-> Total Loss: -1.9467 | Class Loss: 0.2889 | Box MSE: 0.0067
+
+=== Epoch 2 Summary ===
+Average Total Loss : -1.8478
+Average Class Loss : 0.4770
+Average Box MSE    : 0.0042
+------------------------------
+Epoch [3/7] Batch [100/3000]-> Total Loss: -2.3697 | Class Loss: 0.2760 | Box MSE: 0.0022
+Epoch [3/7] Batch [200/3000]-> Total Loss: -2.4003 | Class Loss: 0.2899 | Box MSE: 0.0017
+Epoch [3/7] Batch [300/3000]-> Total Loss: -2.0754 | Class Loss: 0.4552 | Box MSE: 0.0026
+Epoch [3/7] Batch [400/3000]-> Total Loss: -1.8076 | Class Loss: 0.6728 | Box MSE: 0.0020
+Epoch [3/7] Batch [500/3000]-> Total Loss: -2.4234 | Class Loss: 0.2410 | Box MSE: 0.0024
+Epoch [3/7] Batch [600/3000]-> Total Loss: -1.5802 | Class Loss: 0.5842 | Box MSE: 0.0061
+Epoch [3/7] Batch [700/3000]-> Total Loss: -2.2689 | Class Loss: 0.3681 | Box MSE: 0.0021
+Epoch [3/7] Batch [800/3000]-> Total Loss: -2.3015 | Class Loss: 0.3153 | Box MSE: 0.0027
+Epoch [3/7] Batch [900/3000]-> Total Loss: -2.2855 | Class Loss: 0.2396 | Box MSE: 0.0042
+Epoch [3/7] Batch [1000/3000]-> Total Loss: -2.2298 | Class Loss: 0.3873 | Box MSE: 0.0024
+Epoch [3/7] Batch [1100/3000]-> Total Loss: -2.1693 | Class Loss: 0.4084 | Box MSE: 0.0027
+Epoch [3/7] Batch [1200/3000]-> Total Loss: -2.7579 | Class Loss: 0.0974 | Box MSE: 0.0017
+Epoch [3/7] Batch [1300/3000]-> Total Loss: -2.4349 | Class Loss: 0.2316 | Box MSE: 0.0030
+Epoch [3/7] Batch [1400/3000]-> Total Loss: -2.7436 | Class Loss: 0.1176 | Box MSE: 0.0017
+Epoch [3/7] Batch [1500/3000]-> Total Loss: -2.6450 | Class Loss: 0.1879 | Box MSE: 0.0016
+Epoch [3/7] Batch [1600/3000]-> Total Loss: -2.6804 | Class Loss: 0.1068 | Box MSE: 0.0027
+Epoch [3/7] Batch [1700/3000]-> Total Loss: -2.2717 | Class Loss: 0.2932 | Box MSE: 0.0038
+Epoch [3/7] Batch [1800/3000]-> Total Loss: -2.4906 | Class Loss: 0.2375 | Box MSE: 0.0026
+Epoch [3/7] Batch [1900/3000]-> Total Loss: -1.9293 | Class Loss: 0.6052 | Box MSE: 0.0021
+Epoch [3/7] Batch [2000/3000]-> Total Loss: -0.8061 | Class Loss: 0.4346 | Box MSE: 0.0165
+Epoch [3/7] Batch [2100/3000]-> Total Loss: -2.5051 | Class Loss: 0.2218 | Box MSE: 0.0028
+Epoch [3/7] Batch [2200/3000]-> Total Loss: -2.4711 | Class Loss: 0.1952 | Box MSE: 0.0037
+Epoch [3/7] Batch [2300/3000]-> Total Loss: -2.6465 | Class Loss: 0.2157 | Box MSE: 0.0016
+Epoch [3/7] Batch [2400/3000]-> Total Loss: -2.8206 | Class Loss: 0.1497 | Box MSE: 0.0010
+Epoch [3/7] Batch [2500/3000]-> Total Loss: -2.4399 | Class Loss: 0.2679 | Box MSE: 0.0029
+Epoch [3/7] Batch [2600/3000]-> Total Loss: -2.8263 | Class Loss: 0.1187 | Box MSE: 0.0017
+Epoch [3/7] Batch [2700/3000]-> Total Loss: -2.5294 | Class Loss: 0.2572 | Box MSE: 0.0023
+Epoch [3/7] Batch [2800/3000]-> Total Loss: -2.4960 | Class Loss: 0.3138 | Box MSE: 0.0017
+Epoch [3/7] Batch [2900/3000]-> Total Loss: -2.4945 | Class Loss: 0.2455 | Box MSE: 0.0029
+Epoch [3/7] Batch [3000/3000]-> Total Loss: -2.3614 | Class Loss: 0.3693 | Box MSE: 0.0021
+
+=== Epoch 3 Summary ===
+Average Total Loss : -2.2068
+Average Class Loss : 0.3656
+Average Box MSE    : 0.0032
+------------------------------
+Epoch [4/7] Batch [100/3000]-> Total Loss: -2.6503 | Class Loss: 0.1685 | Box MSE: 0.0028
+Epoch [4/7] Batch [200/3000]-> Total Loss: -2.8807 | Class Loss: 0.1519 | Box MSE: 0.0009
+Epoch [4/7] Batch [300/3000]-> Total Loss: -2.3188 | Class Loss: 0.4205 | Box MSE: 0.0017
+Epoch [4/7] Batch [400/3000]-> Total Loss: -3.0309 | Class Loss: 0.0565 | Box MSE: 0.0013
+Epoch [4/7] Batch [500/3000]-> Total Loss: -2.3327 | Class Loss: 0.3942 | Box MSE: 0.0021
+Epoch [4/7] Batch [600/3000]-> Total Loss: -2.7278 | Class Loss: 0.1869 | Box MSE: 0.0020
+Epoch [4/7] Batch [700/3000]-> Total Loss: -2.4759 | Class Loss: 0.2313 | Box MSE: 0.0036
+Epoch [4/7] Batch [800/3000]-> Total Loss: -2.3717 | Class Loss: 0.4111 | Box MSE: 0.0015
+Epoch [4/7] Batch [900/3000]-> Total Loss: -1.4286 | Class Loss: 0.6730 | Box MSE: 0.0058
+Epoch [4/7] Batch [1000/3000]-> Total Loss: -2.9442 | Class Loss: 0.1260 | Box MSE: 0.0012
+Epoch [4/7] Batch [1100/3000]-> Total Loss: -2.1910 | Class Loss: 0.4886 | Box MSE: 0.0019
+Epoch [4/7] Batch [1200/3000]-> Total Loss: -2.6219 | Class Loss: 0.2862 | Box MSE: 0.0015
+Epoch [4/7] Batch [1300/3000]-> Total Loss: -1.1372 | Class Loss: 0.7922 | Box MSE: 0.0064
+Epoch [4/7] Batch [1400/3000]-> Total Loss: -2.4319 | Class Loss: 0.3600 | Box MSE: 0.0020
+Epoch [4/7] Batch [1500/3000]-> Total Loss: -2.2428 | Class Loss: 0.3301 | Box MSE: 0.0043
+Epoch [4/7] Batch [1600/3000]-> Total Loss: -1.6659 | Class Loss: 0.7187 | Box MSE: 0.0028
+Epoch [4/7] Batch [1700/3000]-> Total Loss: -1.8704 | Class Loss: 0.3305 | Box MSE: 0.0077
+Epoch [4/7] Batch [1800/3000]-> Total Loss: -2.5906 | Class Loss: 0.3289 | Box MSE: 0.0012
+Epoch [4/7] Batch [1900/3000]-> Total Loss: -2.4713 | Class Loss: 0.3686 | Box MSE: 0.0016
+Epoch [4/7] Batch [2000/3000]-> Total Loss: -2.6373 | Class Loss: 0.2908 | Box MSE: 0.0015
+Epoch [4/7] Batch [2100/3000]-> Total Loss: -2.0471 | Class Loss: 0.4324 | Box MSE: 0.0043
+Epoch [4/7] Batch [2200/3000]-> Total Loss: -2.7775 | Class Loss: 0.1248 | Box MSE: 0.0033
+Epoch [4/7] Batch [2300/3000]-> Total Loss: -2.5090 | Class Loss: 0.3606 | Box MSE: 0.0015
+Epoch [4/7] Batch [2400/3000]-> Total Loss: -2.8730 | Class Loss: 0.1544 | Box MSE: 0.0020
+Epoch [4/7] Batch [2500/3000]-> Total Loss: -2.3351 | Class Loss: 0.4503 | Box MSE: 0.0015
+Epoch [4/7] Batch [2600/3000]-> Total Loss: -2.6899 | Class Loss: 0.2457 | Box MSE: 0.0020
+Epoch [4/7] Batch [2700/3000]-> Total Loss: -3.0687 | Class Loss: 0.0988 | Box MSE: 0.0014
+Epoch [4/7] Batch [2800/3000]-> Total Loss: -2.6987 | Class Loss: 0.2515 | Box MSE: 0.0019
+Epoch [4/7] Batch [2900/3000]-> Total Loss: -2.7394 | Class Loss: 0.2776 | Box MSE: 0.0011
+Epoch [4/7] Batch [3000/3000]-> Total Loss: -2.9518 | Class Loss: 0.1701 | Box MSE: 0.0012
+
+=== Epoch 4 Summary ===
+Average Total Loss : -2.5164
+Average Class Loss : 0.2868
+Average Box MSE    : 0.0025
+------------------------------
+Epoch [5/7] Batch [100/3000]-> Total Loss: -2.6656 | Class Loss: 0.3021 | Box MSE: 0.0014
+Epoch [5/7] Batch [200/3000]-> Total Loss: -2.8798 | Class Loss: 0.1715 | Box MSE: 0.0019
+Epoch [5/7] Batch [300/3000]-> Total Loss: -2.5441 | Class Loss: 0.3168 | Box MSE: 0.0022
+Epoch [5/7] Batch [400/3000]-> Total Loss: -2.7351 | Class Loss: 0.1485 | Box MSE: 0.0036
+Epoch [5/7] Batch [500/3000]-> Total Loss: -3.0190 | Class Loss: 0.1278 | Box MSE: 0.0016
+Epoch [5/7] Batch [600/3000]-> Total Loss: -2.8944 | Class Loss: 0.1927 | Box MSE: 0.0015
+Epoch [5/7] Batch [700/3000]-> Total Loss: -3.2646 | Class Loss: 0.0070 | Box MSE: 0.0017
+Epoch [5/7] Batch [800/3000]-> Total Loss: -2.1294 | Class Loss: 0.4828 | Box MSE: 0.0028
+Epoch [5/7] Batch [900/3000]-> Total Loss: -2.7134 | Class Loss: 0.1509 | Box MSE: 0.0038
+Epoch [5/7] Batch [1000/3000]-> Total Loss: -2.3672 | Class Loss: 0.3431 | Box MSE: 0.0033
+Epoch [5/7] Batch [1100/3000]-> Total Loss: -3.3891 | Class Loss: 0.0213 | Box MSE: 0.0006
+Epoch [5/7] Batch [1200/3000]-> Total Loss: -3.0661 | Class Loss: 0.1182 | Box MSE: 0.0015
+Epoch [5/7] Batch [1300/3000]-> Total Loss: -3.3466 | Class Loss: 0.0378 | Box MSE: 0.0007
+Epoch [5/7] Batch [1400/3000]-> Total Loss: -3.0819 | Class Loss: 0.1611 | Box MSE: 0.0007
+Epoch [5/7] Batch [1500/3000]-> Total Loss: -3.0372 | Class Loss: 0.0905 | Box MSE: 0.0024
+Epoch [5/7] Batch [1600/3000]-> Total Loss: -3.0713 | Class Loss: 0.1388 | Box MSE: 0.0013
+Epoch [5/7] Batch [1700/3000]-> Total Loss: -2.1803 | Class Loss: 0.4827 | Box MSE: 0.0024
+Epoch [5/7] Batch [1800/3000]-> Total Loss: -2.8367 | Class Loss: 0.1956 | Box MSE: 0.0022
+Epoch [5/7] Batch [1900/3000]-> Total Loss: -3.0087 | Class Loss: 0.0672 | Box MSE: 0.0031
+Epoch [5/7] Batch [2000/3000]-> Total Loss: -2.7387 | Class Loss: 0.0562 | Box MSE: 0.0055
+Epoch [5/7] Batch [2100/3000]-> Total Loss: -3.3629 | Class Loss: 0.0118 | Box MSE: 0.0013
+Epoch [5/7] Batch [2200/3000]-> Total Loss: -2.9952 | Class Loss: 0.1997 | Box MSE: 0.0010
+Epoch [5/7] Batch [2300/3000]-> Total Loss: -2.9141 | Class Loss: 0.1659 | Box MSE: 0.0022
+Epoch [5/7] Batch [2400/3000]-> Total Loss: -1.8132 | Class Loss: 0.6654 | Box MSE: 0.0022
+Epoch [5/7] Batch [2500/3000]-> Total Loss: -3.0673 | Class Loss: 0.1628 | Box MSE: 0.0011
+Epoch [5/7] Batch [2600/3000]-> Total Loss: -2.9704 | Class Loss: 0.2063 | Box MSE: 0.0011
+Epoch [5/7] Batch [2700/3000]-> Total Loss: -3.3451 | Class Loss: 0.0458 | Box MSE: 0.0010
+Epoch [5/7] Batch [2800/3000]-> Total Loss: -3.3169 | Class Loss: 0.0664 | Box MSE: 0.0009
+Epoch [5/7] Batch [2900/3000]-> Total Loss: -2.6983 | Class Loss: 0.3220 | Box MSE: 0.0013
+Epoch [5/7] Batch [3000/3000]-> Total Loss: -3.0559 | Class Loss: 0.1506 | Box MSE: 0.0015
+
+=== Epoch 5 Summary ===
+Average Total Loss : -2.8075
+Average Class Loss : 0.2170
+Average Box MSE    : 0.0020
+------------------------------
+Epoch [6/7] Batch [100/3000]-> Total Loss: -3.3545 | Class Loss: 0.0398 | Box MSE: 0.0012
+Epoch [6/7] Batch [200/3000]-> Total Loss: -3.1151 | Class Loss: 0.1660 | Box MSE: 0.0008
+Epoch [6/7] Batch [300/3000]-> Total Loss: -3.1616 | Class Loss: 0.0876 | Box MSE: 0.0019
+Epoch [6/7] Batch [400/3000]-> Total Loss: -2.9289 | Class Loss: 0.2466 | Box MSE: 0.0009
+Epoch [6/7] Batch [500/3000]-> Total Loss: -1.9622 | Class Loss: 0.5224 | Box MSE: 0.0035
+Epoch [6/7] Batch [600/3000]-> Total Loss: -3.2574 | Class Loss: 0.0287 | Box MSE: 0.0022
+Epoch [6/7] Batch [700/3000]-> Total Loss: -3.2630 | Class Loss: 0.0531 | Box MSE: 0.0017
+Epoch [6/7] Batch [800/3000]-> Total Loss: -2.3519 | Class Loss: 0.3758 | Box MSE: 0.0031
+Epoch [6/7] Batch [900/3000]-> Total Loss: -3.1410 | Class Loss: 0.1521 | Box MSE: 0.0010
+Epoch [6/7] Batch [1000/3000]-> Total Loss: -3.0997 | Class Loss: 0.1300 | Box MSE: 0.0017
+Epoch [6/7] Batch [1100/3000]-> Total Loss: -2.3233 | Class Loss: 0.3786 | Box MSE: 0.0032
+Epoch [6/7] Batch [1200/3000]-> Total Loss: -2.9417 | Class Loss: 0.1341 | Box MSE: 0.0028
+Epoch [6/7] Batch [1300/3000]-> Total Loss: -3.0818 | Class Loss: 0.1719 | Box MSE: 0.0011
+Epoch [6/7] Batch [1400/3000]-> Total Loss: -3.1611 | Class Loss: 0.1110 | Box MSE: 0.0016
+Epoch [6/7] Batch [1500/3000]-> Total Loss: -3.1689 | Class Loss: 0.1614 | Box MSE: 0.0007
+Epoch [6/7] Batch [1600/3000]-> Total Loss: -3.0926 | Class Loss: 0.1689 | Box MSE: 0.0011
+Epoch [6/7] Batch [1700/3000]-> Total Loss: -3.0975 | Class Loss: 0.1173 | Box MSE: 0.0020
+Epoch [6/7] Batch [1800/3000]-> Total Loss: -3.4664 | Class Loss: 0.0295 | Box MSE: 0.0008
+Epoch [6/7] Batch [1900/3000]-> Total Loss: -3.0894 | Class Loss: 0.1472 | Box MSE: 0.0016
+Epoch [6/7] Batch [2000/3000]-> Total Loss: -3.3667 | Class Loss: 0.0878 | Box MSE: 0.0005
+Epoch [6/7] Batch [2100/3000]-> Total Loss: -3.3899 | Class Loss: 0.0181 | Box MSE: 0.0016
+Epoch [6/7] Batch [2200/3000]-> Total Loss: -2.6763 | Class Loss: 0.2990 | Box MSE: 0.0020
+Epoch [6/7] Batch [2300/3000]-> Total Loss: -2.9018 | Class Loss: 0.2229 | Box MSE: 0.0017
+Epoch [6/7] Batch [2400/3000]-> Total Loss: -3.2849 | Class Loss: 0.0680 | Box MSE: 0.0016
+Epoch [6/7] Batch [2500/3000]-> Total Loss: -3.2411 | Class Loss: 0.1166 | Box MSE: 0.0010
+Epoch [6/7] Batch [2600/3000]-> Total Loss: -3.0607 | Class Loss: 0.1530 | Box MSE: 0.0018
+Epoch [6/7] Batch [2700/3000]-> Total Loss: -3.2552 | Class Loss: 0.1170 | Box MSE: 0.0010
+Epoch [6/7] Batch [2800/3000]-> Total Loss: -3.2258 | Class Loss: 0.1336 | Box MSE: 0.0009
+Epoch [6/7] Batch [2900/3000]-> Total Loss: -2.8704 | Class Loss: 0.3005 | Box MSE: 0.0006
+Epoch [6/7] Batch [3000/3000]-> Total Loss: -3.4304 | Class Loss: 0.0478 | Box MSE: 0.0009
+
+=== Epoch 6 Summary ===
+Average Total Loss : -3.0550
+Average Class Loss : 0.1555
+Average Box MSE    : 0.0016
+------------------------------
+Epoch [7/7] Batch [100/3000]-> Total Loss: -2.9959 | Class Loss: 0.1327 | Box MSE: 0.0027
+Epoch [7/7] Batch [200/3000]-> Total Loss: -3.0644 | Class Loss: 0.1641 | Box MSE: 0.0016
+Epoch [7/7] Batch [300/3000]-> Total Loss: -2.3483 | Class Loss: 0.0850 | Box MSE: 0.0083
+Epoch [7/7] Batch [400/3000]-> Total Loss: -3.3679 | Class Loss: 0.0295 | Box MSE: 0.0017
+Epoch [7/7] Batch [500/3000]-> Total Loss: -3.1980 | Class Loss: 0.1491 | Box MSE: 0.0009
+Epoch [7/7] Batch [600/3000]-> Total Loss: -3.4186 | Class Loss: 0.0580 | Box MSE: 0.0009
+Epoch [7/7] Batch [700/3000]-> Total Loss: -3.0793 | Class Loss: 0.1992 | Box MSE: 0.0009
+Epoch [7/7] Batch [800/3000]-> Total Loss: -3.0596 | Class Loss: 0.2207 | Box MSE: 0.0006
+Epoch [7/7] Batch [900/3000]-> Total Loss: -3.3165 | Class Loss: 0.0578 | Box MSE: 0.0016
+Epoch [7/7] Batch [1000/3000]-> Total Loss: -3.3994 | Class Loss: 0.0615 | Box MSE: 0.0010
+Epoch [7/7] Batch [1100/3000]-> Total Loss: -3.1963 | Class Loss: 0.1571 | Box MSE: 0.0008
+Epoch [7/7] Batch [1200/3000]-> Total Loss: -3.5666 | Class Loss: 0.0196 | Box MSE: 0.0005
+Epoch [7/7] Batch [1300/3000]-> Total Loss: -3.4659 | Class Loss: 0.0413 | Box MSE: 0.0008
+Epoch [7/7] Batch [1400/3000]-> Total Loss: -2.8172 | Class Loss: 0.2519 | Box MSE: 0.0019
+Epoch [7/7] Batch [1500/3000]-> Total Loss: -3.4838 | Class Loss: 0.0357 | Box MSE: 0.0008
+Epoch [7/7] Batch [1600/3000]-> Total Loss: -3.0321 | Class Loss: 0.1999 | Box MSE: 0.0012
+Epoch [7/7] Batch [1700/3000]-> Total Loss: -3.4698 | Class Loss: 0.0340 | Box MSE: 0.0010
+Epoch [7/7] Batch [1800/3000]-> Total Loss: -2.7158 | Class Loss: 0.3236 | Box MSE: 0.0014
+Epoch [7/7] Batch [1900/3000]-> Total Loss: -3.2049 | Class Loss: 0.1246 | Box MSE: 0.0013
+Epoch [7/7] Batch [2000/3000]-> Total Loss: -3.3738 | Class Loss: 0.1049 | Box MSE: 0.0004
+Epoch [7/7] Batch [2100/3000]-> Total Loss: -3.5839 | Class Loss: 0.0040 | Box MSE: 0.0007
+Epoch [7/7] Batch [2200/3000]-> Total Loss: -3.5844 | Class Loss: 0.0157 | Box MSE: 0.0005
+Epoch [7/7] Batch [2300/3000]-> Total Loss: -3.2747 | Class Loss: 0.1017 | Box MSE: 0.0012
+Epoch [7/7] Batch [2400/3000]-> Total Loss: -3.4382 | Class Loss: 0.0524 | Box MSE: 0.0009
+Epoch [7/7] Batch [2500/3000]-> Total Loss: -3.1189 | Class Loss: 0.1986 | Box MSE: 0.0006
+Epoch [7/7] Batch [2600/3000]-> Total Loss: -3.1619 | Class Loss: 0.1616 | Box MSE: 0.0010
+Epoch [7/7] Batch [2700/3000]-> Total Loss: -3.5009 | Class Loss: 0.0425 | Box MSE: 0.0006
+Epoch [7/7] Batch [2800/3000]-> Total Loss: -3.2618 | Class Loss: 0.1349 | Box MSE: 0.0007
+Epoch [7/7] Batch [2900/3000]-> Total Loss: -3.4644 | Class Loss: 0.0357 | Box MSE: 0.0010
+Epoch [7/7] Batch [3000/3000]-> Total Loss: -3.5176 | Class Loss: 0.0331 | Box MSE: 0.0007
+
+=== Epoch 7 Summary ===
+Average Total Loss : -3.1986
+Average Class Loss : 0.1196
+Average Box MSE    : 0.0014
+------------------------------

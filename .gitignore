@@ -1,0 +1,29 @@
+# =====================================================================
+# PYTHON & SYSTEM CACHES
+# =====================================================================
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# =====================================================================
+# MACHINE LEARNING ASSETS (DO NOT TRACK HEAVY BINARIES)
+# =====================================================================
+# Block heavy dataset partitions
+#*.h5
+#*.hdf5
+#*.npy
+
+# Block heavy machine learning model weights
+#*.pth
+#*.pt
+#*.pkl
+
+# =====================================================================
+# LOCAL OUTPUTS & INTERMEDIATES
+# =====================================================================
+# Block local raw plot dump directories if needed
+results/raw_plots/
